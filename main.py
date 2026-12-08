@@ -132,6 +132,6 @@ def chat_with_curator(req: ChatRequest):
 os.makedirs("static", exist_ok=True)
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
-@app.get("/")
+@app.get("/hq")
 def read_index():
     return FileResponse("static/index.html")
